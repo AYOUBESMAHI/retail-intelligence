@@ -1,6 +1,59 @@
 # Retail Intelligence
 
-Price, product catalog, and promotion tracking for 6 Moroccan tech e-commerce stores (`MAD`), built with Playwright, pandas, PostgreSQL, FastAPI, n8n, and Power BI.
+Retail Intelligence is an automated market-monitoring pipeline for the Moroccan tech e-commerce market. It scrapes product listings daily across 6 major online stores in `MAD`, repairs encoding issues, normalizes brands/models and hardware specifications (`RAM`, `storage`, `CPU`, `GPU`, screen size, etc.), tracks price history and active promotion periods in PostgreSQL, exposes asynchronous job endpoints via FastAPI for n8n scheduling/alerts, and feeds a multi-page Power BI dashboard.
+
+## System Architecture
+
+```text
++-------------------------------------------------------------------+
+|                   Orchestration & Entrypoints                     |
+|   n8n Schedules / Telegram Alerts  -->  FastAPI (src/api.py)      |
+|   Manual / Local Runs              -->  CLI (src/main.py)         |
++---------------------------------+---------------------------------+
+                                  |
+                                  v
++-------------------------------------------------------------------+
+|               Service Layer (src/services/pipeline_service.py)    |
+|   ProcessPoolExecutor per retailer | cancel & concurrency control |
++---------------------------------+---------------------------------+
+                                  |
+                                  v
++-------------------------------------------------------------------+
+|            Data Collection (src/collectors/, Playwright)          |
+|   BaseScraper + 6 site scrapers (Electroplanet, Jumia, Marjane    |
+|   Mall, Next Level PC, MicroMagma, Setup Game)                    |
++---------------------------------+---------------------------------+
+                                  |
+                                  v
++-------------------------------------------------------------------+
+|          Cleaning & Enrichment (src/cleaning/, src/processing/)   |
+|   product_parser -> product_enricher -> data_preparation          |
+|   (Mojibake fix, rules.json mapping, canonical JSONB specs)       |
++---------------------------------+---------------------------------+
+                                  |
+                                  v
++-------------------------------------------------------------------+
+|         Storage & Analytics (src/database/, PostgreSQL, BI)       |
+|   Bulk upserts (products, retailer_products, price_snapshots)     |
+|   -> promotion_detection (promotions) -> Power BI Dashboard       |
++-------------------------------------------------------------------+
+```
+
+## Technologies Used
+
+| Technology | Role in Project |
+| :--- | :--- |
+| **Python 3.12** | Core language for scraping, data processing, services, and API |
+| **Playwright & Google Chrome** | Headless browser automation for JS-rendered store listings and infinite-scroll pages |
+| **BeautifulSoup4 / lxml** | Fast HTML parsing helpers alongside in-page DOM extraction |
+| **pandas & NumPy** | DataFrame cleaning, filtering, rule-based enrichment, and vectorized promotion detection |
+| **PostgreSQL** | Central relational store for canonical products, daily price snapshots, and promotion periods (`jsonb` specs, indexed queries) |
+| **SQLAlchemy & psycopg2** | Database connection pooling (`connect_timeout`, SSL) and bulk `ON CONFLICT` upserts |
+| **FastAPI, Uvicorn & Pydantic** | Async background-job REST API (`/scrape`, `/promotions/*`, `/jobs/*`) with request validation and single-job locking |
+| **Docker** | Containerizes the FastAPI + Chrome scraper runtime (`mcr.microsoft.com/playwright/python`) for server deployment |
+| **n8n** | Schedules daily scrapes/promotion runs, monitors job completion, and generates Telegram notifications/reports |
+| **Power BI** | Multi-page analytical dashboard for price comparison, discount tracking, and brand/category trends |
+| **pytest** | Offline unit and API test suite using mocked DB connections and static HTML/DataFrame fixtures |
 
 ## Retailers Covered
 
