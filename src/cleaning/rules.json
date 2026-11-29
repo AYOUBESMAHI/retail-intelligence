@@ -1,0 +1,2533 @@
+{
+  "parser": {
+    "brands": [
+      "Samsung",
+      "Apple",
+      "Xiaomi",
+      "Redmi",
+      "Poco",
+      "Huawei",
+      "Oppo",
+      "Realme",
+      "Infinix",
+      "Lenovo",
+      "Asus",
+      "HP",
+      "Dell",
+      "Acer",
+      "MSI",
+      "LG",
+      "Sony",
+      "TCL",
+      "Hisense",
+      "Canon",
+      "Epson",
+      "Kingston",
+      "Logitech",
+      "Razer",
+      "JBL",
+      "Philips",
+      "Moulinex",
+      "Bosch",
+      "Whirlpool",
+      "Beko",
+      "Taurus",
+      "Zatec",
+      "Haier",
+      "Tefal",
+      "Rowenta",
+      "Braun",
+      "Kenwood",
+      "Delonghi",
+      "Crucial",
+      "SanDisk",
+      "Western Digital",
+      "Seagate",
+      "Corsair",
+      "Gigabyte",
+      "Honor",
+      "Itel",
+      "Nokia",
+      "Tecno",
+      "Motorola",
+      "Shtel",
+      "Accent",
+      "Blackview",
+      "Pantum",
+      "Rongta",
+      "Phomemo",
+      "Xprinter",
+      "Gainscha",
+      "Thomson",
+      "Sharp",
+      "Sonic",
+      "Morsat",
+      "Echolink",
+      "Daiko",
+      "Elexia",
+      "TP-Link",
+      "Dobe",
+      "Ipega",
+      "Miraz",
+      "Venom",
+      "Jemco",
+      "Willico",
+      "Leader",
+      "Brother",
+      "Ricoh",
+      "Kodak",
+      "Vivo",
+      "ZTE",
+      "Nubia",
+      "Nintendo",
+      "Anker",
+      "Baseus",
+      "Ugreen",
+      "Hikvision",
+      "Dahua",
+      "Mercusys",
+      "D-Link",
+      "Tenda",
+      "Cooler Master",
+      "Thermaltake",
+      "BenQ",
+      "ViewSonic",
+      "Toshiba",
+      "Panasonic",
+      "Digiclass",
+      "Revolution",
+      "Generic",
+      "Mecool",
+      "Krohler",
+      "WDLink",
+      "Otvo",
+      "Attack Shark",
+      "North Bayou",
+      "Citytek",
+      "SVC",
+      "ZKTeco",
+      "Jmary",
+      "Handboss",
+      "Hoco",
+      "ADATA",
+      "MGS",
+      "Jabra",
+      "Fayz",
+      "Data Frog",
+      "Memo",
+      "MYTH",
+      "PNY",
+      "Verbatim",
+      "Roch",
+      "Roxon",
+      "Jedel",
+      "Vision",
+      "Logicom",
+      "Venezia",
+      "Pritom",
+      "Xtrike",
+      "Technostar",
+      "Siera",
+      "Twolf",
+      "T-Wolf",
+      "Imice",
+      "Gamesir",
+      "Foneng",
+      "Kontrolfreek",
+      "Aiwa",
+      "XTRMLAB",
+      "Tornado",
+      "Aitech",
+      "Fitco",
+      "Schneider",
+      "Skyworth",
+      "Telefunken",
+      "Vectron",
+      "Techvision",
+      "Villaon",
+      "Bdf",
+      "Kobo",
+      "Wacom",
+      "Onikuma",
+      "Kisonli",
+      "Euro Toner",
+      "Fujitsu Siemens",
+      "OnePlus",
+      "Nothing",
+      "Ray-Ban",
+      "Meta",
+      "Kindle",
+      "Amazon",
+      "Nova",
+      "NextLevelPC",
+      "Connect",
+      "Google",
+      "CHiQ",
+      "Hybrok",
+      "Cooltek",
+      "Arctic",
+      "Energy Sistem",
+      "M4G",
+      "Hiksemi",
+      "Goui",
+      "TwinMOS",
+      "AMD",
+      "Intel",
+      "Lexar",
+      "Aerocool",
+      "Cougar",
+      "Hollyland",
+      "HyperX",
+      "DeepCool",
+      "SG",
+      "Antec",
+      "Rapoo",
+      "Palit",
+      "iiyama",
+      "Marvo",
+      "Elgato",
+      "ASRock",
+      "Gamdias",
+      "NZXT",
+      "Zotac",
+      "Sapphire",
+      "Noctua",
+      "Be Quiet",
+      "Trust",
+      "Genius",
+      "Redragon",
+      "Fantech",
+      "Havit",
+      "SteelSeries",
+      "Turtle Beach",
+      "Rockstar",
+      "EA Sports",
+      "Naughty Dog",
+      "Ubisoft",
+      "Konami",
+      "Capcom",
+      "Sega",
+      "Bandai Namco",
+      "Square Enix",
+      "Activision",
+      "Microsoft",
+      "Fujitsu",
+      "G-Tab",
+      "Hyte",
+      "Skillchairs",
+      "V380",
+      "BSP",
+      "R36S",
+      "Playseat",
+      "Setup Game"
+    ],
+    "brand_aliases": {
+      "hewlett packard": "HP",
+      "hewlett-packard": "HP",
+      "hp 3com": "HP",
+      "redmi": "Xiaomi",
+      "poco": "Xiaomi",
+      "kröhler": "Krohler",
+      "krohler": "Krohler",
+      "zk teco": "ZKTeco",
+      "zkteco": "ZKTeco",
+      "nintendo switch": "Nintendo",
+      "xbox": "Microsoft",
+      "playstation": "Sony",
+      "nextlevelpc": "NextLevelPC",
+      "next level pc": "NextLevelPC",
+      "tp-link": "TP-Link",
+      "tplink": "TP-Link",
+      "benq": "BenQ",
+      "msi": "MSI",
+      "hp": "HP",
+      "lg": "LG",
+      "tcl": "TCL",
+      "aoc": "AOC",
+      "jbl": "JBL",
+      "zte": "ZTE",
+      "amd": "AMD",
+      "sg": "SG",
+      "pny": "PNY",
+      "microsoft": "Microsoft",
+      "xbox series": "Microsoft",
+      "series x": "Microsoft",
+      "series s": "Microsoft",
+      "fujitsu": "Fujitsu",
+      "fujitsu siemens": "Fujitsu",
+      "g-tab": "G-Tab",
+      "gtab": "G-Tab",
+      "hyte": "Hyte",
+      "skillchairs": "Skillchairs",
+      "v380": "V380",
+      "v380 pro": "V380",
+      "v380pro": "V380",
+      "bsp": "BSP",
+      "r36s": "R36S",
+      "chiq": "CHiQ",
+      "visio": "Vision"
+    },
+    "canon_brands": {
+      "samsung": "Samsung",
+      "apple": "Apple",
+      "xiaomi": "Xiaomi",
+      "oppo": "Oppo",
+      "tecno": "Tecno",
+      "honor": "Honor",
+      "vivo": "Vivo",
+      "google": "Google",
+      "itel": "Itel",
+      "blackview": "Blackview",
+      "realme": "Realme",
+      "nothing": "Nothing",
+      "nokia": "Nokia",
+      "lenovo": "Lenovo",
+      "asus": "Asus",
+      "hp": "HP",
+      "dell": "Dell",
+      "acer": "Acer",
+      "msi": "MSI",
+      "lg": "LG",
+      "sony": "Sony",
+      "tcl": "TCL",
+      "hisense": "Hisense",
+      "canon": "Canon",
+      "epson": "Epson",
+      "kingston": "Kingston",
+      "logitech": "Logitech",
+      "razer": "Razer",
+      "jbl": "JBL",
+      "philips": "Philips",
+      "corsair": "Corsair",
+      "gigabyte": "Gigabyte",
+      "redragon": "Redragon",
+      "aoc": "AOC",
+      "fujitsu": "Fujitsu"
+    },
+    "brand_patterns": {
+      "Google": "Google(?!\\s*tv)",
+      "Vision": "Vision(?!\\s*ai)",
+      "Nothing": "Nothing(?=\\s+phone)",
+      "Meta": "Meta(?=\\s+(?:quest|ray))",
+      "One": "(?!)"
+    },
+    "brand_variants": {
+      "ZKTeco": "ZK\\s?Teco",
+      "D-Link": "W-D-LINK|D-Link",
+      "NextLevelPC": "Next\\s?Level\\s?PC"
+    },
+    "no_search_aliases": [
+      "xbox",
+      "playstation",
+      "nintendo switch"
+    ],
+    "weak_brands": [
+      "amd",
+      "intel"
+    ],
+    "platform_brands": [
+      "nintendo"
+    ],
+    "platform_holders": [
+      "sony",
+      "nintendo",
+      "microsoft"
+    ],
+    "hint_junk": [
+      "renewed",
+      "reconditionné",
+      "neuf",
+      "occasion",
+      "télévision",
+      "television",
+      "manette",
+      "manettes",
+      "chargeur",
+      "game",
+      "poignée",
+      "lecteur",
+      "dock",
+      "caméra",
+      "station",
+      "hub",
+      "adaptateur",
+      "gamer",
+      "combo",
+      "mini",
+      "neo",
+      "fifa",
+      "on",
+      "one",
+      "m3",
+      "lp",
+      "tapis",
+      "joy-con",
+      "aircooler",
+      "pc",
+      "tx",
+      "support",
+      "câble",
+      "cable",
+      "smart",
+      "imprimante",
+      "souris",
+      "clavier",
+      "casque",
+      "ecran",
+      "écran",
+      "moniteur",
+      "tablette"
+    ],
+    "high_confidence_brand_lines": [
+      [
+        "\\bmacbook\\b",
+        "Apple"
+      ],
+      [
+        "\\b(?:thinkpad|ideapad|yoga|legion)\\b",
+        "Lenovo"
+      ],
+      [
+        "\\b(?:probook|elitebook|pavilion|omen|victus|prodesk)\\b",
+        "HP"
+      ],
+      [
+        "\\b(?:latitude|optiplex|vostro|precision|inspiron|xps)\\b",
+        "Dell"
+      ],
+      [
+        "\\b(?:vivobook|zenbook|expertbook|rog|tuf)\\b",
+        "Asus"
+      ],
+      [
+        "\\b(?:aspire|swift|predator)\\b",
+        "Acer"
+      ],
+      [
+        "\\b(?:katana|cyborg|stealth)\\b",
+        "MSI"
+      ],
+      [
+        "\\blifebook\\b",
+        "Fujitsu"
+      ],
+      [
+        "\\bgalaxy\\b",
+        "Samsung"
+      ],
+      [
+        "\\bkontrolfreek\\b",
+        "Kontrolfreek"
+      ],
+      [
+        "\\b(?:tecno|pova\\s*\\d?)\\b",
+        "Tecno"
+      ],
+      [
+        "\\bfreeclip\\b",
+        "Huawei"
+      ]
+    ],
+    "line_to_brand": [
+      [
+        "\\bpixma\\b|\\bcanoscan\\b|\\blide\\s?\\d{3}\\b",
+        "Canon"
+      ],
+      [
+        "\\becotank\\b",
+        "Epson"
+      ],
+      [
+        "\\blaserjet\\b|\\bdeskjet\\b|\\bsmart\\s+tank\\b",
+        "HP"
+      ],
+      [
+        "\\biphone\\b",
+        "Apple"
+      ],
+      [
+        "\\bgalaxy\\b",
+        "Samsung"
+      ],
+      [
+        "\\bvivobook\\b|\\bexpertbook\\b",
+        "Asus"
+      ],
+      [
+        "\\baspire\\b|\\bswift\\s\\d\\b",
+        "Acer"
+      ],
+      [
+        "\\blatitude\\b",
+        "Dell"
+      ],
+      [
+        "\\bmatebook\\b|\\bmatepad\\b",
+        "Huawei"
+      ],
+      [
+        "\\bthinkpad\\b|\\bideapad\\b",
+        "Lenovo"
+      ],
+      [
+        "\\bmegabook\\b",
+        "Tecno"
+      ],
+      [
+        "\\bp2500w?\\b",
+        "Pantum"
+      ],
+      [
+        "\\brp\\d{3}[a-z]?\\b",
+        "Rongta"
+      ],
+      [
+        "\\bcyborg\\b|\\bkatana\\b|\\bgf\\d{2}\\b",
+        "MSI"
+      ],
+      [
+        "\\bevolve\\s?\\d{2}\\b",
+        "Jabra"
+      ],
+      [
+        "\\bzk\\s?teco\\b",
+        "ZKTeco"
+      ],
+      [
+        "\\bm171\\b",
+        "Logitech"
+      ],
+      [
+        "\\b(?:elitebook|probook|pavill?[io]n|zbook|omen|envy|victus|laserjet|spectre|elitedesk|prodesk|proliant|compaq|6[03]00\\s+pro)\\b",
+        "HP"
+      ],
+      [
+        "\\be[5-7]\\d{3}\\b",
+        "Dell"
+      ],
+      [
+        "\\b(?:inspiron|precision|pr[ée]cision|optiplex|vostro|xps|alienware|poweredge)\\b",
+        "Dell"
+      ],
+      [
+        "\\b(?:thinkcentre|thinkbook|legion|yoga|ideacentre|loq)\\b",
+        "Lenovo"
+      ],
+      [
+        "\\b(?:predator|nitro|travelmate|chromebook\\s+spin)\\b",
+        "Acer"
+      ],
+      [
+        "\\b(?:zenbook|rog|tuf\\s+gaming|proart|expertbook|zenfone)\\b",
+        "Asus"
+      ],
+      [
+        "\\b(?:ipad|imac|airpods|apple\\s+watch)\\b",
+        "Apple"
+      ],
+      [
+        "\\b(?:surface\\s+(?:pro|laptop|go))\\b",
+        "Microsoft"
+      ],
+      [
+        "\\b(?:redmi|poco)\\b",
+        "Xiaomi"
+      ],
+      [
+        "\\b(?:raider|stealth|titan|vector|katana|thin|modern|prestige|pulse|sword|crosshair)\\s+\\d",
+        "MSI"
+      ],
+      [
+        "\\bseries\\s+[xs]\\b",
+        "Microsoft"
+      ],
+      [
+        "\\b(?:console\\s+)?one\\s+[sxd]\\b",
+        "Microsoft"
+      ],
+      [
+        "\\blifebook\\b",
+        "Fujitsu"
+      ],
+      [
+        "\\bkishi\\b",
+        "Razer"
+      ],
+      [
+        "\\bdualsense\\b|\\bdualshock\\b",
+        "Sony"
+      ],
+      [
+        "^(?:pack\\s+)?console\\s+(?:sony\\s+)?ps[2345]\\b|^ps[2345]\\b",
+        "Sony"
+      ],
+      [
+        "\\b840\\s+g\\d\\b",
+        "HP"
+      ],
+      [
+        "\\br36s\\b",
+        "R36S"
+      ],
+      [
+        "\\bg-?tab\\b",
+        "G-Tab"
+      ],
+      [
+        "\\bhyte\\b",
+        "Hyte"
+      ],
+      [
+        "\\bv380(?:pro)?\\b",
+        "V380"
+      ],
+      [
+        "\\bbsp-d\\d\\b",
+        "BSP"
+      ],
+      [
+        "\\b32s5k\\b",
+        "CHiQ"
+      ],
+      [
+        "\\bneo\\s*1[345]\\b(?!.*macbook)",
+        "Thomson"
+      ],
+      [
+        "^(?:pack\\s+)?console\\s+xbox\\b|^xbox\\b",
+        "Microsoft"
+      ],
+      [
+        "^joy-?con\\b|^switch\\s*(?:2|oled|lite)\\b",
+        "Nintendo"
+      ]
+    ],
+    "game_publishers": [
+      [
+        "red dead|grand theft auto|\\bgta\\b",
+        "Rockstar"
+      ],
+      [
+        "last of us",
+        "Naughty Dog"
+      ],
+      [
+        "ghost of (?:tsushima|yotei)|god of war|gran turismo|spider-?man|astro bot|horizon (?:zero|forbidden)|uncharted|bloodborne",
+        "Sony"
+      ],
+      [
+        "\\bmario\\b|zelda|pok[eé]mon|kirby|animal crossing|splatoon|metroid|smash bros",
+        "Nintendo"
+      ],
+      [
+        "call of duty|crash (?:team|bandicoot)|spyro|diablo|overwatch",
+        "Activision"
+      ],
+      [
+        "\\bea sports\\b|\\bfc\\s?\\d{2}\\b|\\bfifa\\b",
+        "EA Sports"
+      ],
+      [
+        "battlefield|need for speed",
+        "EA"
+      ],
+      [
+        "assassin'?s creed|the crew|far cry|just dance|rainbow six",
+        "Ubisoft"
+      ],
+      [
+        "\\bmafia\\b|nba 2k|borderlands|bioshock",
+        "2K"
+      ],
+      [
+        "yakuza|like a dragon|\\bsonic\\b",
+        "Sega"
+      ],
+      [
+        "silent hill|metal gear|efootball",
+        "Konami"
+      ],
+      [
+        "\\bnioh\\b|dynasty warriors",
+        "Koei Tecmo"
+      ],
+      [
+        "resident evil|monster hunter|street fighter",
+        "Capcom"
+      ],
+      [
+        "tekken|dragon ball|elden ring",
+        "Bandai Namco"
+      ],
+      [
+        "final fantasy|kingdom hearts",
+        "Square Enix"
+      ],
+      [
+        "gear club",
+        "Microids"
+      ],
+      [
+        "minecraft",
+        "Mojang"
+      ],
+      [
+        "cuphead",
+        "Studio MDHR"
+      ],
+      [
+        "crimson desert",
+        "Pearl Abyss"
+      ]
+    ],
+    "generic_words": [
+      "smart",
+      "tv",
+      "téléviseur",
+      "televiseur",
+      "télévision",
+      "pc",
+      "ordinateur",
+      "portable",
+      "imprimante",
+      "multifonction",
+      "laser",
+      "thermique",
+      "thermiques",
+      "photo",
+      "support",
+      "câble",
+      "cable",
+      "adaptateur",
+      "tapis",
+      "manette",
+      "station",
+      "console",
+      "chargeur",
+      "clavier",
+      "souris",
+      "casque",
+      "caméra",
+      "camera",
+      "repose-bras",
+      "petit",
+      "grand",
+      "mini",
+      "universel",
+      "universelle",
+      "de",
+      "du",
+      "des",
+      "la",
+      "le",
+      "les",
+      "à",
+      "a",
+      "et",
+      "en",
+      "pour",
+      "avec",
+      "neuf",
+      "led",
+      "qled",
+      "oled",
+      "uhd",
+      "fhd",
+      "full",
+      "hd",
+      "4k",
+      "mural",
+      "double",
+      "jeu",
+      "jeux",
+      "charge",
+      "gaming",
+      "gamer",
+      "ticket",
+      "tickets",
+      "étiquettes",
+      "d'étiquettes",
+      "étiquette",
+      "code",
+      "barre",
+      "barres",
+      "codes-barres",
+      "reçus",
+      "disque",
+      "dur",
+      "clé",
+      "usb",
+      "hub",
+      "écran",
+      "ecran",
+      "sac",
+      "housse",
+      "batterie",
+      "ventilateur",
+      "refroidisseur",
+      "tablette",
+      "smartphone",
+      "téléphone",
+      "montre",
+      "intelligente",
+      "carte",
+      "graphique",
+      "mémoire",
+      "ram",
+      "ssd",
+      "hdd",
+      "routeur",
+      "webcam",
+      "microphone",
+      "enceinte",
+      "alimentation",
+      "boîtier",
+      "kit",
+      "pack",
+      "lot",
+      "set",
+      "ergonomique",
+      "filaire",
+      "sans",
+      "fil",
+      "bluetooth",
+      "wifi",
+      "wi-fi",
+      "convertisseur",
+      "rallonge",
+      "onduleur",
+      "tour",
+      "jet",
+      "d'encre",
+      "encre",
+      "scanner",
+      "tambour",
+      "toner",
+      "d'image",
+      "image",
+      "secteur",
+      "écouteurs",
+      "paire",
+      "switch",
+      "coffret",
+      "réseau",
+      "lecteur",
+      "moniteur",
+      "balance",
+      "télécommande",
+      "game",
+      "stick",
+      "gamepad",
+      "face",
+      "rangement",
+      "casque-micro",
+      "professionnel",
+      "professionnelle",
+      "coupleur",
+      "refroidissement",
+      "dernière",
+      "génération",
+      "protection",
+      "électrique",
+      "réglable",
+      "aluminium",
+      "produit",
+      "nettoyage",
+      "adaptable",
+      "rétro",
+      "hdmi",
+      "ps5",
+      "ps4",
+      "xbox",
+      "design",
+      "dock",
+      "dual",
+      "ac",
+      "réservoirs",
+      "rèservoires",
+      "tout-en-un",
+      "wireless",
+      "idéal",
+      "base",
+      "surface",
+      "xxxl",
+      "xxl",
+      "non",
+      "spécifié",
+      "cuir",
+      "gel",
+      "silicone",
+      "anti-sag",
+      "sim",
+      "aléatoires",
+      "aléatoire",
+      "pliable",
+      "niveaux",
+      "ethernet",
+      "doigts",
+      "rgb",
+      "tridirectionnelle",
+      "tx",
+      "imp",
+      "setup",
+      "bundle",
+      "pate",
+      "pâte",
+      "boitier",
+      "geforce",
+      "radeon",
+      "complet",
+      "bureau",
+      "enceintes",
+      "capteur",
+      "optique",
+      "tactile",
+      "ultrabook",
+      "poignée",
+      "poignee",
+      "fr",
+      "fra",
+      "vf"
+    ],
+    "colors": [
+      "noir",
+      "blanc",
+      "gris",
+      "rouge",
+      "bleu",
+      "vert",
+      "jaune",
+      "rose",
+      "mauve",
+      "violet",
+      "orange",
+      "argent",
+      "or",
+      "doré",
+      "gold",
+      "black",
+      "white",
+      "silver",
+      "grey",
+      "gray",
+      "blue",
+      "green",
+      "red",
+      "pink",
+      "purple",
+      "aléatoire",
+      "marron",
+      "beige",
+      "titane",
+      "graphite",
+      "bronze"
+    ],
+    "stop_brand_extra": [
+      "generic",
+      "design",
+      "couleur",
+      "marque",
+      "compatible",
+      "classic",
+      "modèle",
+      "modele",
+      "nouvelle",
+      "version",
+      "type",
+      "intel",
+      "amd",
+      "windows",
+      "android",
+      "google",
+      "ps5",
+      "ps4",
+      "ps3",
+      "ps2",
+      "psp",
+      "dsi",
+      "3ds",
+      "xbox",
+      "switch",
+      "pro",
+      "sim",
+      "spécifié",
+      "premium",
+      "original",
+      "nouveau",
+      "universal"
+    ],
+    "not_a_brand": [
+      "azerty",
+      "qwerty",
+      "garant",
+      "garantie",
+      "gratuit",
+      "gratuite",
+      "gratuits",
+      "offert",
+      "offerte",
+      "officiel",
+      "officielle",
+      "maroc",
+      "gta",
+      "pda",
+      "cd",
+      "dvd",
+      "vpn",
+      "nfc",
+      "fr",
+      "poignée",
+      "poignee",
+      "joy-con",
+      "joycon",
+      "joy-cons"
+    ],
+    "acronyms": [
+      "tv",
+      "led",
+      "qled",
+      "oled",
+      "pc",
+      "usb",
+      "hdmi",
+      "ssd",
+      "hdd",
+      "ram",
+      "rom",
+      "gpu",
+      "rgb",
+      "wifi",
+      "hd",
+      "fhd",
+      "uhd",
+      "lcd",
+      "ips",
+      "ps5",
+      "ps4",
+      "ps3",
+      "ps2",
+      "psp",
+      "dc",
+      "ac",
+      "pd",
+      "vga",
+      "rj45",
+      "nvme",
+      "gb",
+      "go",
+      "to",
+      "tb",
+      "tnt",
+      "hdr10",
+      "ai",
+      "os",
+      "a4",
+      "xxl",
+      "dect",
+      "dpi",
+      "mfp",
+      "rtx",
+      "gtx",
+      "amd",
+      "ddr",
+      "qhd",
+      "tuf",
+      "rog",
+      "mag",
+      "mpg",
+      "loq",
+      "argb",
+      "qned",
+      "cpu",
+      "atx",
+      "psu",
+      "pcie",
+      "va",
+      "tn",
+      "fps",
+      "ms",
+      "hz",
+      "usb-c"
+    ],
+    "small_words": [
+      "de",
+      "du",
+      "des",
+      "la",
+      "le",
+      "les",
+      "à",
+      "et",
+      "en",
+      "pour",
+      "avec",
+      "sans",
+      "sur",
+      "au",
+      "aux",
+      "un",
+      "une",
+      "vers"
+    ],
+    "product_case": {
+      "iphone": "iPhone",
+      "ipad": "iPad",
+      "macbook": "MacBook",
+      "airpods": "AirPods",
+      "imac": "iMac",
+      "playstation": "PlayStation",
+      "ps5": "PS5",
+      "ps4": "PS4",
+      "ps3": "PS3",
+      "msi-modern": "MSI Modern",
+      "dualsense": "DualSense",
+      "thinkpad": "ThinkPad",
+      "probook": "ProBook",
+      "elitebook": "EliteBook",
+      "ideapad": "IdeaPad",
+      "vivobook": "VivoBook",
+      "zenbook": "ZenBook",
+      "latitude": "Latitude"
+    },
+    "laptop_case": {
+      "thinkpad": "ThinkPad",
+      "probook": "ProBook",
+      "elitebook": "EliteBook",
+      "ideapad": "IdeaPad",
+      "vivobook": "VivoBook",
+      "zenbook": "ZenBook",
+      "macbook": "MacBook",
+      "latitude": "Latitude",
+      "optiplex": "OptiPlex",
+      "lifebook": "Lifebook"
+    },
+    "mojibake_map": {
+      "Ã©": "é",
+      "Ã¨": "è",
+      "Ã\u00a0": "à",
+      "Ã ": "à ",
+      "Ã¢": "â",
+      "Ãª": "ê",
+      "Ã®": "î",
+      "Ã¯": "ï",
+      "Ã´": "ô",
+      "Ã¶": "ö",
+      "Ã»": "û",
+      "Ã¼": "ü",
+      "Ã¹": "ù",
+      "Ã§": "ç",
+      "Ã‰": "É",
+      "Ãˆ": "È",
+      "Ã€": "À",
+      "Ã‡": "Ç",
+      "ÃŠ": "Ê",
+      "Ã”": "Ô",
+      "Â°": "°",
+      "Â«": "«",
+      "Â»": "»",
+      "â€™": "'",
+      "â€˜": "'",
+      "â€œ": "\"",
+      "â€\u009d": "\"",
+      "â€\u009c": "\"",
+      "â€“": "–",
+      "â€”": "—",
+      "â‚¬": "€",
+      "Å“": "œ"
+    },
+    "generic_starters": [
+      "support",
+      "câble",
+      "cable",
+      "tapis",
+      "adaptateur",
+      "chargeur",
+      "batterie",
+      "boîtier",
+      "boitier",
+      "sac",
+      "housse",
+      "repose-bras",
+      "hub",
+      "station",
+      "lot de",
+      "souris",
+      "clavier",
+      "manette",
+      "camera",
+      "caméra",
+      "télécommande",
+      "balance",
+      "casque",
+      "convertisseur",
+      "micro",
+      "ventilateur",
+      "face avant",
+      "rangement",
+      "spray",
+      "giga 360",
+      "mini ssd",
+      "pc portable neuf",
+      "téléviseur",
+      "smart tv",
+      "tv smart",
+      "console de jeu",
+      "terminal mobile"
+    ],
+    "junk_models": [
+      "unique",
+      "capuchon",
+      "modulaire",
+      "classique",
+      "vendu",
+      "gaming"
+    ]
+  },
+  "category_corrections": [
+    {
+      "name": "laptop_recovery",
+      "require_is_laptop": true,
+      "source_categories": [
+        "Computer Accessories",
+        "Desktop Computers",
+        "Computer Components",
+        "Gaming"
+      ],
+      "target_category": "Laptops",
+      "fallback_id": 2
+    },
+    {
+      "name": "keep_real_laptop",
+      "require_is_laptop": true,
+      "source_categories": [
+        "Laptops"
+      ],
+      "target_category": "Laptops",
+      "fallback_id": 2
+    },
+    {
+      "name": "micromagma_printers",
+      "url_any": [
+        "consommables-imprimantes",
+        "/imprimante"
+      ],
+      "target_category": "Printers",
+      "fallback_id": 9
+    },
+    {
+      "name": "micromagma_accessories",
+      "url_any": [
+        "autres-accessoires",
+        "casque-vr"
+      ],
+      "target_category": "Computer Accessories",
+      "fallback_id": 10
+    },
+    {
+      "name": "nextlevel_monitors_in_tvs",
+      "source_categories": [
+        "TVs"
+      ],
+      "any_of": {
+        "url_any": [
+          "nextlevelpc",
+          "/687-televiseur"
+        ],
+        "name_any": [
+          "odyssey",
+          "viewfinity",
+          "smart monitor"
+        ]
+      },
+      "target_category": "Monitors",
+      "fallback_id": 6
+    },
+    {
+      "name": "marjane_smartphones_oppo_reno_in_laptops",
+      "source_categories": [
+        "Laptops"
+      ],
+      "name_all": [
+        "reno",
+        "oppo"
+      ],
+      "target_category": "Smartphones",
+      "fallback_id": 1
+    },
+    {
+      "name": "marjane_tablets_in_laptops",
+      "source_categories": [
+        "Laptops"
+      ],
+      "name_any": [
+        "matepad",
+        "tablette"
+      ],
+      "target_category": "Tablets",
+      "fallback_id": 8
+    },
+    {
+      "name": "tablets_in_smartphones",
+      "source_categories": [
+        "Smartphones"
+      ],
+      "name_regex": "\\btab\\b|\\btab\\s?[a-z]?\\d|\\btablet\\b|\\btablette\\b|\\bipad\\b|matepad|redmi\\s+pad|galaxy\\s+tab",
+      "target_category": "Tablets",
+      "fallback_id": 8
+    },
+    {
+      "name": "freeclip_in_smartphones",
+      "source_categories": [
+        "Smartphones"
+      ],
+      "name_any": [
+        "freeclip"
+      ],
+      "target_category": "Computer Accessories",
+      "fallback_id": 10
+    },
+    {
+      "name": "monitors_in_components",
+      "source_categories": [
+        "Computer Components"
+      ],
+      "name_any": [
+        "g27i",
+        "ecran",
+        "écran",
+        "moniteur",
+        "monitor"
+      ],
+      "target_category": "Monitors",
+      "fallback_id": 6
+    },
+    {
+      "name": "legion_go_handheld",
+      "source_categories": [
+        "Laptops"
+      ],
+      "name_any": [
+        "legion go"
+      ],
+      "target_category": "Gaming",
+      "fallback_id": 5
+    },
+    {
+      "name": "bags_in_laptops",
+      "source_categories": [
+        "Laptops"
+      ],
+      "require_not_laptop": true,
+      "name_any": [
+        "sac de transport",
+        "sacoche",
+        "housse",
+        "backpack",
+        "bag"
+      ],
+      "target_category": "Computer Accessories",
+      "fallback_id": 10
+    },
+    {
+      "name": "monitors_in_desktops",
+      "source_categories": [
+        "Desktop Computers"
+      ],
+      "name_any": [
+        "ecran",
+        "écran",
+        "moniteur",
+        "monitor",
+        "aoc",
+        "z38c",
+        "e170sb",
+        "g pro",
+        "se2722h",
+        "e221c",
+        "e240",
+        "b193"
+      ],
+      "target_category": "Monitors",
+      "fallback_id": 6
+    },
+    {
+      "name": "laptops_in_desktops",
+      "source_categories": [
+        "Desktop Computers"
+      ],
+      "name_any": [
+        "pc portable",
+        "laptop",
+        "elitebook",
+        "x360",
+        "thinkpad",
+        "latitude"
+      ],
+      "target_category": "Laptops",
+      "fallback_id": 2
+    }
+  ],
+  "enricher": {
+    "drop_name_patterns": [
+      "\\b(?:carte\\s+(?:roblox|playstation|steam|apple|itunes|psn|cadeau)|gift\\s*card)\\b",
+      "\\b(?:mcafee\\s+total\\s+protection|antivirus|safe\\s+connect\\s+vpn)\\b",
+      "\\b(?:emporte-pi[èe]ces?\\s+pok[ée]mon|moules?\\s+pour\\s+biscuits)\\b",
+      "\\b(?:fayz\\s*-\\s*d[ée]sodorisant|d[ée]sodorisant)\\b",
+      "\\b(?:balance\\s+de\\s+bagages)\\b",
+      "\\b(?:ouvre-porte\\s+de\\s+garage|t[ée]l[ée]commande\\s+universelle\\s*-\\s*non\\s+sp[ée]cifi[ée])\\b",
+      "\\b(?:cam[ée]ra\\s+de\\s+surveillance\\s+solaire\\s+v380pro)\\b",
+      "\\b(?:tablette\\s+de\\s+dessin|ardoise\\s+magic|magic\\s+pad|tablette\\s+d['’][ée]criture)\\b",
+      "\\b(?:terminal\\s+mobile\\s+pda|tablette\\s+de\\s+signature)\\b",
+      "\\b(?:7\\s+pouces\\s+[ée]cran\\s+lcd\\s+hdmi\\s+tactile)\\b",
+      "\\b(?:montre\\s+intelligente\\s+g-tab)\\b",
+      "\\bt[ée]l[ée]phone\\s+fixe\\b|\\bdect\\b"
+    ],
+    "junk_models": [
+      "unique",
+      "capuchon",
+      "modulaire",
+      "classique",
+      "vendu"
+    ],
+    "non_promo_keywords": [
+      "jumia express",
+      "express",
+      "boutique officielle",
+      "official store",
+      "rupture",
+      "en rupture",
+      "épuisé",
+      "epuise",
+      "indisponible",
+      "hors stock",
+      "nouveau",
+      "nouveauté",
+      "new"
+    ],
+    "promo_badge_rules": [
+      {
+        "badge": "Black Friday",
+        "keywords": [
+          "black friday"
+        ],
+        "check_name": true
+      },
+      {
+        "badge": "Vente Flash",
+        "keywords": [
+          "vente flash",
+          "flash sale"
+        ],
+        "check_name": false
+      },
+      {
+        "badge": "En Solde",
+        "keywords": [
+          "en solde",
+          "soldes",
+          "solde"
+        ],
+        "check_name": false
+      },
+      {
+        "badge": "Exclusivité Web",
+        "keywords": [
+          "exclusiv"
+        ],
+        "check_name": false
+      },
+      {
+        "badge": "Promo",
+        "keywords": [
+          "promo",
+          "promotion",
+          "offre"
+        ],
+        "check_name": false
+      }
+    ],
+    "default_subcategories": {
+      "Smartphones": "Android",
+      "Laptops": "Standard Laptops",
+      "Desktop Computers": "Office Desktops",
+      "Monitors": "Office Monitors",
+      "TVs": "Standard LED TVs",
+      "Tablets": "Android Tablets",
+      "Printers": "Inkjet Printers",
+      "Gaming": "Gaming Accessories",
+      "Computer Accessories": "Other Accessories",
+      "Computer Components": "Other Components"
+    },
+    "static_subcategories_by_category": {
+      "Smartphones": [
+        "Android",
+        "iOS"
+      ],
+      "Laptops": [
+        "Gaming Laptops",
+        "Standard Laptops",
+        "Ultrabooks & Business Laptops"
+      ],
+      "Desktop Computers": [
+        "Gaming Desktops",
+        "Office Desktops"
+      ],
+      "Monitors": [
+        "Gaming Monitors",
+        "Office Monitors"
+      ],
+      "TVs": [
+        "OLED TVs",
+        "QLED TVs",
+        "Smart TVs",
+        "Standard LED TVs"
+      ],
+      "Tablets": [
+        "Android Tablets",
+        "E-Readers",
+        "iPads"
+      ],
+      "Printers": [
+        "Consumables (Inks & Toners)",
+        "Inkjet Printers",
+        "Laser Printers",
+        "Scanners",
+        "Thermal Printers"
+      ],
+      "Gaming": [
+        "Cables & Adapters",
+        "Consoles",
+        "Controllers",
+        "Gaming Accessories",
+        "Gaming Chairs",
+        "Headsets & Audio",
+        "Keyboards",
+        "Mice",
+        "Mouse Pads",
+        "Power Adapters & Chargers",
+        "Speakers & Soundbars",
+        "Stands & Mounts",
+        "Video Games",
+        "Webcams & Microphones"
+      ],
+      "Computer Accessories": [
+        "Bags & Cases",
+        "Cables & Adapters",
+        "Controllers",
+        "External Storage & Memory Cards",
+        "Headsets & Audio",
+        "Keyboards",
+        "Mice",
+        "Mouse Pads",
+        "Networking",
+        "Other Accessories",
+        "Speakers & Soundbars",
+        "Stands & Mounts",
+        "Video Games",
+        "Webcams & Microphones"
+      ],
+      "Computer Components": [
+        "Bags & Cases",
+        "Cables & Adapters",
+        "Cooling & Thermal Paste",
+        "External Storage & Memory Cards",
+        "Graphics Cards",
+        "Headsets & Audio",
+        "Internal Storage (SSDs & HDDs)",
+        "Mice",
+        "Motherboards",
+        "Mouse Pads",
+        "Networking",
+        "Other Components",
+        "Power Adapters & Chargers",
+        "Power Supplies (PSUs)",
+        "RAM (Memory)",
+        "Stands & Mounts",
+        "Video Games",
+        "Webcams & Microphones"
+      ]
+    },
+    "subcategory_rules": {
+      "Smartphones": [
+        {
+          "subcategory": "iOS",
+          "brand_any": [
+            "apple"
+          ],
+          "name_any": [
+            "iphone",
+            "ios"
+          ],
+          "url_any": [
+            "iphone"
+          ]
+        }
+      ],
+      "Laptops": [
+        {
+          "subcategory": "Gaming Laptops",
+          "name_any": [
+            "gamer",
+            "gaming",
+            "tuf",
+            "rog",
+            "legion",
+            "cyborg",
+            "katana",
+            "nitro",
+            "victus",
+            "omen",
+            "predator",
+            "raider",
+            "stealth",
+            "loq",
+            "thin 15"
+          ],
+          "name_regex": "\\b(?:rtx|gtx)\\s*\\d{4}\\b",
+          "url_any": [
+            "/pc-portable-gamer/"
+          ]
+        },
+        {
+          "subcategory": "Ultrabooks & Business Laptops",
+          "name_any": [
+            "macbook",
+            "zenbook",
+            "swift",
+            "thinkpad",
+            "elitebook",
+            "latitude",
+            "matebook",
+            "modern",
+            "envy",
+            "spectre",
+            "surface laptop",
+            "expertbook",
+            "xps",
+            "probook",
+            "x270",
+            "x240",
+            "l13",
+            "l380",
+            "l390",
+            "t480",
+            "t490",
+            "e5470",
+            "e5550",
+            "e7440",
+            "e7480",
+            "lifebook"
+          ]
+        }
+      ],
+      "Desktop Computers": [
+        {
+          "subcategory": "Gaming Desktops",
+          "name_any": [
+            "gamer",
+            "gaming",
+            "tour gaming",
+            "rtx",
+            "gtx"
+          ],
+          "url_any": [
+            "/pc-gamer/",
+            "/pc-gamer-maroc/"
+          ]
+        }
+      ],
+      "Monitors": [
+        {
+          "subcategory": "Gaming Monitors",
+          "name_any": [
+            "gamer",
+            "gaming",
+            "odyssey",
+            "tuf",
+            "ultragear",
+            "curved",
+            "incurvé",
+            "freesync",
+            "g-sync",
+            "1ms",
+            "0.5ms"
+          ],
+          "name_regex": "\\b(120|144|165|180|200|240|280|300|360)\\s*Hz\\b",
+          "url_any": [
+            "/ecran-gamer"
+          ],
+          "exclude_name_any": [
+            "mp252l",
+            "pro mp",
+            "business",
+            "bureautique"
+          ]
+        }
+      ],
+      "TVs": [
+        {
+          "subcategory": "OLED TVs",
+          "name_any": [
+            "oled"
+          ]
+        },
+        {
+          "subcategory": "QLED TVs",
+          "name_any": [
+            "qled",
+            "qned"
+          ]
+        },
+        {
+          "subcategory": "Smart TVs",
+          "name_any": [
+            "smart",
+            "google tv",
+            "android tv",
+            "tizen",
+            "webos"
+          ]
+        }
+      ],
+      "Tablets": [
+        {
+          "subcategory": "iPads",
+          "name_any": [
+            "ipad"
+          ]
+        },
+        {
+          "subcategory": "E-Readers",
+          "name_any": [
+            "kobo",
+            "kindle",
+            "liseuse",
+            "e-reader"
+          ]
+        }
+      ],
+      "Printers": [
+        {
+          "subcategory": "Scanners",
+          "name_any": [
+            "scanner",
+            "canoscan",
+            "lide"
+          ]
+        },
+        {
+          "subcategory": "Consumables (Inks & Toners)",
+          "name_any": [
+            "bouteille",
+            "cartouche",
+            "toner",
+            "ruban",
+            "tambour",
+            "bac"
+          ],
+          "url_any": [
+            "/consommables"
+          ]
+        },
+        {
+          "subcategory": "Consumables (Inks & Toners)",
+          "name_any": [
+            "encre"
+          ],
+          "exclude_name_any": [
+            "imprimante",
+            "multifonction",
+            "ecotank",
+            "smart tank",
+            "pixma",
+            "laserjet"
+          ]
+        },
+        {
+          "subcategory": "Laser Printers",
+          "name_any": [
+            "laser",
+            "laserjet"
+          ]
+        },
+        {
+          "subcategory": "Thermal Printers",
+          "name_any": [
+            "thermique",
+            "thermal",
+            "reçus",
+            "recu",
+            "ticket",
+            "étiquette",
+            "etiquette",
+            "p831",
+            "d520",
+            "rp326",
+            "rp421"
+          ]
+        }
+      ],
+      "Gaming": [
+        {
+          "subcategory": "Gaming Chairs",
+          "name_any": [
+            "chaise",
+            "fauteuil",
+            "seat",
+            "playseat",
+            "skillchairs"
+          ],
+          "url_any": [
+            "/chaise"
+          ]
+        },
+        {
+          "subcategory": "Consoles",
+          "name_any": [
+            "pack console",
+            "console de jeu",
+            "playstation portal",
+            "ps5 slim",
+            "xbox series",
+            "switch oled",
+            "r36s",
+            "console v2",
+            "legion go",
+            "psp 1000",
+            "psp 2000",
+            "psp 3000"
+          ],
+          "name_regex": "\\bconsole\\s+(?:ps[45]|playstation|xbox|switch|retro|r[ée]tro)\\b",
+          "url_any": [
+            "/console"
+          ],
+          "exclude_name_any": [
+            "manette",
+            "câble",
+            "cable",
+            "housse",
+            "coque",
+            "batterie",
+            "support"
+          ]
+        },
+        {
+          "subcategory": "Controllers",
+          "name_any": [
+            "manette",
+            "gamepad",
+            "controller",
+            "dualsense",
+            "dualshock",
+            "joy-con",
+            "joycon",
+            "volant",
+            "joystick",
+            "driving force",
+            "g29",
+            "g920",
+            "gc300w"
+          ],
+          "url_any": [
+            "/manette"
+          ]
+        },
+        {
+          "subcategory": "Video Games",
+          "name_any": [
+            "jeu",
+            "jeux",
+            "disc",
+            "cd",
+            "cartouche",
+            "fifa",
+            "gta",
+            "grand theft auto",
+            "spiderman",
+            "spider-man",
+            "mario",
+            "zelda",
+            "fc 24",
+            "fc 25",
+            "call of duty",
+            "god of war",
+            "pokemon",
+            "pokémon",
+            "cuphead",
+            "crimson desert",
+            "minecraft",
+            "édition java",
+            "bedrock"
+          ],
+          "url_any": [
+            "/jeux"
+          ],
+          "exclude_name_any": [
+            "manette",
+            "console",
+            "volant",
+            "casque",
+            "clavier",
+            "souris"
+          ]
+        },
+        {
+          "subcategory": "Mouse Pads",
+          "name_any": [
+            "tapis de souris",
+            "tapis souris",
+            "mouse pad",
+            "mousepad",
+            "tapis gamer"
+          ],
+          "model_eq": "mouse pad"
+        },
+        {
+          "subcategory": "Mice",
+          "name_any": [
+            "souris",
+            "mouse",
+            "فأرة",
+            "deathadder",
+            "basilisk",
+            "viper",
+            "aerox",
+            "attack shark",
+            "g pro x",
+            "g502",
+            "superlight",
+            "g102",
+            "g305",
+            "g203"
+          ],
+          "url_any": [
+            "/souris"
+          ],
+          "exclude_name_any": [
+            "tapis",
+            "pad",
+            "convertisseur",
+            "support"
+          ]
+        },
+        {
+          "subcategory": "Keyboards",
+          "name_any": [
+            "clavier",
+            "keyboard",
+            "blackwidow",
+            "huntsman",
+            "apex",
+            "g915",
+            "g213",
+            "k55",
+            "k70",
+            "cynosa",
+            "alloy",
+            "forge gk",
+            "ziyou lang"
+          ],
+          "url_any": [
+            "/clavier"
+          ]
+        },
+        {
+          "subcategory": "Headsets & Audio",
+          "name_any": [
+            "casque",
+            "headset",
+            "écouteurs",
+            "ecouteurs",
+            "earbuds",
+            "freeclip",
+            "blackshark",
+            "kraken",
+            "cloud ii",
+            "cloud 2",
+            "cloud iii",
+            "arctis",
+            "g435",
+            "g733",
+            "recon",
+            "h110",
+            "h340",
+            "g522",
+            "g pro x 2 lightspeed"
+          ],
+          "url_any": [
+            "/casque"
+          ]
+        },
+        {
+          "subcategory": "Speakers & Soundbars",
+          "name_any": [
+            "haut-parleur",
+            "haut parleur",
+            "baffle",
+            "speaker",
+            "enceinte",
+            "soundbar",
+            "subwoofer",
+            "z313",
+            "z407",
+            "z207",
+            "z906",
+            "s527"
+          ]
+        },
+        {
+          "subcategory": "Webcams & Microphones",
+          "name_any": [
+            "webcam",
+            "camera pc",
+            "caméra pc",
+            "microphone",
+            "micro filaire",
+            "micro gaming",
+            "seiren",
+            "yeti gx"
+          ]
+        },
+        {
+          "subcategory": "Power Adapters & Chargers",
+          "name_any": [
+            "chargeur",
+            "batterie pour psp",
+            "batterie manette",
+            "station de charge",
+            "dock de charge"
+          ]
+        },
+        {
+          "subcategory": "Stands & Mounts",
+          "name_any": [
+            "support pour ordinateur",
+            "support pc",
+            "laptop stand",
+            "bras support",
+            "support de bureau",
+            "support manette",
+            "support casque",
+            "support pliable"
+          ]
+        },
+        {
+          "subcategory": "Cables & Adapters",
+          "name_any": [
+            "câble",
+            "cable",
+            "adaptateur",
+            "cordon"
+          ]
+        }
+      ],
+      "Computer Accessories": [
+        {
+          "subcategory": "Bags & Cases",
+          "name_any": [
+            "sac à dos",
+            "sac a dos",
+            "sacoche",
+            "sac de transport",
+            "housse pour ordinateur",
+            "backpack"
+          ]
+        },
+        {
+          "subcategory": "Networking",
+          "name_any": [
+            "switch ethernet",
+            "switch smart",
+            "switch poe",
+            "adaptateur wi-fi",
+            "adaptateur wifi",
+            "carte réseau",
+            "carte reseau",
+            "routeur",
+            "point d'accès",
+            "rj45",
+            "cat6",
+            "cat7"
+          ]
+        },
+        {
+          "subcategory": "External Storage & Memory Cards",
+          "name_any": [
+            "carte mémoire",
+            "carte memoire",
+            "microsd",
+            "sd card",
+            "sdhc",
+            "clé usb",
+            "cle usb",
+            "flash drive",
+            "disque dur externe",
+            "boitier de disque dur"
+          ]
+        },
+        {
+          "subcategory": "Mouse Pads",
+          "name_any": [
+            "tapis de souris",
+            "tapis souris",
+            "mouse pad",
+            "mousepad",
+            "tapis gamer"
+          ],
+          "model_eq": "mouse pad"
+        },
+        {
+          "subcategory": "Mice",
+          "name_any": [
+            "souris",
+            "mouse",
+            "فأرة",
+            "deathadder",
+            "basilisk",
+            "viper",
+            "aerox",
+            "attack shark",
+            "g pro x",
+            "g502",
+            "superlight",
+            "g102",
+            "g305",
+            "g203"
+          ],
+          "url_any": [
+            "/souris"
+          ],
+          "exclude_name_any": [
+            "tapis",
+            "pad",
+            "convertisseur",
+            "support"
+          ]
+        },
+        {
+          "subcategory": "Keyboards",
+          "name_any": [
+            "clavier",
+            "keyboard",
+            "blackwidow",
+            "huntsman",
+            "apex",
+            "g915",
+            "g213",
+            "k55",
+            "k70",
+            "cynosa",
+            "alloy",
+            "forge gk",
+            "ziyou lang"
+          ],
+          "url_any": [
+            "/clavier"
+          ]
+        },
+        {
+          "subcategory": "Headsets & Audio",
+          "name_any": [
+            "casque",
+            "headset",
+            "écouteurs",
+            "ecouteurs",
+            "earbuds",
+            "freeclip",
+            "blackshark",
+            "kraken",
+            "cloud ii",
+            "cloud 2",
+            "cloud iii",
+            "arctis",
+            "g435",
+            "g733",
+            "recon",
+            "h110",
+            "h340",
+            "g522",
+            "g pro x 2 lightspeed"
+          ],
+          "url_any": [
+            "/casque"
+          ]
+        },
+        {
+          "subcategory": "Speakers & Soundbars",
+          "name_any": [
+            "haut-parleur",
+            "haut parleur",
+            "baffle",
+            "speaker",
+            "enceinte",
+            "soundbar",
+            "subwoofer",
+            "z313",
+            "z407",
+            "z207",
+            "z906",
+            "s527"
+          ]
+        },
+        {
+          "subcategory": "Webcams & Microphones",
+          "name_any": [
+            "webcam",
+            "camera pc",
+            "caméra pc",
+            "microphone",
+            "micro filaire",
+            "micro gaming",
+            "seiren",
+            "yeti gx"
+          ]
+        },
+        {
+          "subcategory": "Controllers",
+          "name_any": [
+            "manette",
+            "gamepad",
+            "controller",
+            "dualsense",
+            "dualshock",
+            "joy-con",
+            "joycon",
+            "volant",
+            "joystick",
+            "driving force",
+            "g29",
+            "g920",
+            "gc300w"
+          ],
+          "url_any": [
+            "/manette"
+          ]
+        },
+        {
+          "subcategory": "Video Games",
+          "name_any": [
+            "jeu",
+            "jeux",
+            "disc",
+            "cd",
+            "cartouche",
+            "fifa",
+            "gta",
+            "grand theft auto",
+            "spiderman",
+            "spider-man",
+            "mario",
+            "zelda",
+            "fc 24",
+            "fc 25",
+            "call of duty",
+            "god of war",
+            "pokemon",
+            "pokémon",
+            "cuphead",
+            "crimson desert",
+            "minecraft",
+            "édition java",
+            "bedrock"
+          ],
+          "url_any": [
+            "/jeux"
+          ],
+          "exclude_name_any": [
+            "manette",
+            "console",
+            "volant",
+            "casque",
+            "clavier",
+            "souris"
+          ]
+        },
+        {
+          "subcategory": "Stands & Mounts",
+          "name_any": [
+            "support pour ordinateur",
+            "support pc",
+            "laptop stand",
+            "bras support",
+            "support de bureau",
+            "support manette",
+            "support pliable"
+          ]
+        },
+        {
+          "subcategory": "Cables & Adapters",
+          "name_any": [
+            "câble",
+            "cable",
+            "adaptateur",
+            "cordon",
+            "chargeur",
+            "batterie",
+            "hdmi vert vga",
+            "hdmi to vga",
+            "displayport mâle"
+          ]
+        }
+      ],
+      "Computer Components": [
+        {
+          "subcategory": "Graphics Cards",
+          "name_any": [
+            "carte graphique",
+            "gpu",
+            "geforce",
+            "radeon"
+          ],
+          "name_regex": "\\b(?:rtx|gtx|rx)\\s*\\d{3,4}\\b"
+        },
+        {
+          "subcategory": "Motherboards",
+          "name_any": [
+            "carte mère",
+            "carte mere",
+            "motherboard",
+            "b650",
+            "b760",
+            "z790",
+            "x670",
+            "am4",
+            "am5",
+            "a520",
+            "b550"
+          ]
+        },
+        {
+          "subcategory": "Cooling & Thermal Paste",
+          "name_any": [
+            "watercooling",
+            "refroidisseur",
+            "ventilateur",
+            "cooler",
+            "ventirad",
+            "pâte thermique",
+            "pate thermique",
+            "thermal paste",
+            "refroidissement"
+          ]
+        },
+        {
+          "subcategory": "RAM (Memory)",
+          "name_regex": "\\b(?:ram|ddr4|ddr5|lpddr[45]|m[ée]moire\\s+ram)\\b"
+        },
+        {
+          "subcategory": "Internal Storage (SSDs & HDDs)",
+          "name_regex": "\\b(?:ssd|disque\\s+dur|hdd|nvme|m\\.2)\\b"
+        },
+        {
+          "subcategory": "Power Supplies (PSUs)",
+          "name_regex": "\\b(?:alimentation|psu|power\\s+supply|80\\s*plus|80\\+)\\b"
+        },
+        {
+          "subcategory": "Power Adapters & Chargers",
+          "name_any": [
+            "chargeur",
+            "power adapter"
+          ]
+        },
+        {
+          "subcategory": "Networking",
+          "name_any": [
+            "switch ethernet",
+            "switch smart",
+            "switch poe",
+            "adaptateur wi-fi",
+            "adaptateur wifi",
+            "carte réseau",
+            "carte reseau",
+            "routeur",
+            "point d'accès",
+            "rj45"
+          ]
+        },
+        {
+          "subcategory": "External Storage & Memory Cards",
+          "name_any": [
+            "carte mémoire",
+            "carte memoire",
+            "microsd",
+            "sd card",
+            "sdhc",
+            "clé usb",
+            "cle usb",
+            "flash drive"
+          ]
+        },
+        {
+          "subcategory": "Bags & Cases",
+          "name_any": [
+            "boitier",
+            "boîtier",
+            "case",
+            "sac à dos",
+            "sacoche",
+            "housse"
+          ]
+        },
+        {
+          "subcategory": "Mouse Pads",
+          "name_any": [
+            "tapis de souris",
+            "tapis souris",
+            "mouse pad",
+            "mousepad"
+          ]
+        },
+        {
+          "subcategory": "Mice",
+          "name_any": [
+            "souris",
+            "mouse"
+          ]
+        },
+        {
+          "subcategory": "Headsets & Audio",
+          "name_any": [
+            "casque",
+            "headset",
+            "écouteurs",
+            "earbuds"
+          ]
+        },
+        {
+          "subcategory": "Webcams & Microphones",
+          "name_any": [
+            "webcam",
+            "camera pc",
+            "caméra pc",
+            "microphone",
+            "micro"
+          ]
+        },
+        {
+          "subcategory": "Stands & Mounts",
+          "name_any": [
+            "support",
+            "bras support"
+          ]
+        },
+        {
+          "subcategory": "Cables & Adapters",
+          "name_any": [
+            "câble",
+            "cable",
+            "adaptateur"
+          ]
+        },
+        {
+          "subcategory": "Video Games",
+          "name_any": [
+            "jeu",
+            "jeux"
+          ]
+        }
+      ]
+    },
+    "specifications": {
+      "ram_tiers_gb": [
+        2,
+        3,
+        4,
+        6,
+        8,
+        12,
+        16,
+        24,
+        32,
+        64
+      ],
+      "storage_tiers_gb": [
+        32,
+        64,
+        120,
+        128,
+        240,
+        250,
+        256,
+        500,
+        512,
+        1000,
+        1024,
+        2048
+      ],
+      "colors_en": {
+        "black": "Black",
+        "noir": "Black",
+        "white": "White",
+        "blanc": "White",
+        "grey": "Gray",
+        "gray": "Gray",
+        "gris": "Gray",
+        "silver": "Silver",
+        "argent": "Silver",
+        "blue": "Blue",
+        "bleu": "Blue",
+        "gold": "Gold",
+        "or": "Gold",
+        "doré": "Gold",
+        "dore": "Gold",
+        "green": "Green",
+        "vert": "Green",
+        "pink": "Pink",
+        "rose": "Pink",
+        "purple": "Purple",
+        "violet": "Purple",
+        "mauve": "Purple",
+        "lavender": "Lavender",
+        "lavande": "Lavender",
+        "titanium": "Titanium",
+        "titane": "Titanium",
+        "red": "Red",
+        "rouge": "Red",
+        "yellow": "Yellow",
+        "jaune": "Yellow",
+        "orange": "Orange",
+        "cyan": "Cyan",
+        "graphite": "Graphite",
+        "brown": "Brown",
+        "marron": "Brown",
+        "beige": "Beige",
+        "bronze": "Bronze",
+        "الأسود": "Black",
+        "الوردي": "Pink",
+        "الأزرق": "Blue",
+        "الأبيض": "White"
+      },
+      "gaming_platforms": [
+        {
+          "platform": "PlayStation 5",
+          "keywords": [
+            "ps5",
+            "playstation 5"
+          ]
+        },
+        {
+          "platform": "PlayStation 4",
+          "keywords": [
+            "ps4",
+            "playstation 4"
+          ]
+        },
+        {
+          "platform": "Nintendo Switch",
+          "keywords": [
+            "switch",
+            "nintendo switch"
+          ]
+        },
+        {
+          "platform": "Xbox",
+          "keywords": [
+            "xbox series",
+            "xbox one",
+            "xbox"
+          ]
+        }
+      ]
+    }
+  }
+}

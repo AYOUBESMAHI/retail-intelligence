@@ -1,0 +1,59 @@
+{
+  "name": "Morocco Retail Intelligence",
+  "dataColors": ["#0D9488","#3B82F6","#F59E0B","#E11D48","#6366F1","#0F172A","#64748B","#10B981"],
+  "good": "#10B981",
+  "neutral": "#F59E0B",
+  "bad": "#E11D48",
+  "minimum": "#F0FDFA",
+  "center": "#5EEAD4",
+  "maximum": "#0D9488",
+  "background": "#FFFFFF",
+  "foreground": "#0F172A",
+  "tableAccent": "#0D9488",
+  "textClasses": {
+    "callout": { "fontSize": 24, "fontFace": "Segoe UI Bold", "color": "#0F172A" },
+    "title": { "fontSize": 12, "fontFace": "Segoe UI Semibold", "color": "#0F172A" },
+    "header": { "fontSize": 11, "fontFace": "Segoe UI Semibold", "color": "#334155" },
+    "label": { "fontSize": 10, "fontFace": "Segoe UI", "color": "#64748B" }
+  },
+  "visualStyles": {
+    "page": {
+      "*": {
+        "background": [{ "color": { "solid": { "color": "#F5F7FA" } }, "transparency": 0 }]
+      }
+    },
+    "*": {
+      "*": {
+        "background": [{ "color": { "solid": { "color": "#FFFFFF" } }, "transparency": 0 }],
+        "border": [{ "show": true, "color": { "solid": { "color": "#E2E8F0" } }, "radius": 10 }],
+        "dropShadow": [{ "show": false }],
+        "title": [{
+          "show": true,
+          "fontColor": { "solid": { "color": "#0F172A" } },
+          "fontSize": 12,
+          "fontFamily": "Segoe UI Semibold",
+          "alignment": "left"
+        }],
+        "legend": [{ "show": true, "position": "TopLeft", "fontSize": 10 }],
+        "valueAxis": [{
+          "showAxisTitle": false,
+          "gridlineColor": { "solid": { "color": "#EEF2F6" } },
+          "fontSize": 10
+        }],
+        "categoryAxis": [{ "showAxisTitle": false, "fontSize": 10 }],
+        "visualHeader": [{ "show": true, "transparency": 100 }]
+      }
+    },
+    "card": {
+      "*": {
+        "labels": [{ "fontSize": 24, "fontFamily": "Segoe UI Bold", "color": { "solid": { "color": "#0F172A" } } }],
+        "categoryLabels": [{ "fontSize": 10, "color": { "solid": { "color": "#64748B" } } }]
+      }
+    },
+    "textbox": { "*": { "background": [{ "show": false }], "border": [{ "show": false }] } },
+    "shape": { "*": { "border": [{ "show": false }] } },
+    "image": { "*": { "background": [{ "show": false }], "border": [{ "show": false }] } },
+    "actionButton": { "*": { "border": [{ "show": false }] } },
+    "pageNavigator": { "*": { "background": [{ "show": false }], "border": [{ "show": false }] } }
+  }
+}

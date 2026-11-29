@@ -1,0 +1,370 @@
+{
+  "name": "retail-intelligence(Daily Data Collection & Promotion Processing)",
+  "nodes": [
+    {
+      "parameters": {
+        "amount": 80,
+        "unit": "minutes"
+      },
+      "type": "n8n-nodes-base.wait",
+      "typeVersion": 1.1,
+      "position": [
+        416,
+        176
+      ],
+      "id": "2bbb3162-36fb-474c-8bf9-bad7bfad75c3",
+      "name": "Wait",
+      "webhookId": "fd7b88b7-a66c-4362-97aa-77f3c8307b33"
+    },
+    {
+      "parameters": {
+        "rules": {
+          "values": [
+            {
+              "conditions": {
+                "options": {
+                  "caseSensitive": true,
+                  "leftValue": "",
+                  "typeValidation": "strict",
+                  "version": 3
+                },
+                "conditions": [
+                  {
+                    "leftValue": "={{ $json.status }}",
+                    "rightValue": "running",
+                    "operator": {
+                      "type": "string",
+                      "operation": "equals"
+                    },
+                    "id": "10aa1cec-3dbe-4f53-b96c-ce9ebe99ad3e"
+                  }
+                ],
+                "combinator": "and"
+              },
+              "renameOutput": true,
+              "outputKey": "running"
+            },
+            {
+              "conditions": {
+                "options": {
+                  "caseSensitive": true,
+                  "leftValue": "",
+                  "typeValidation": "strict",
+                  "version": 3
+                },
+                "conditions": [
+                  {
+                    "id": "1f2a0c1d-92c0-464c-89f8-5fca0c468e4b",
+                    "leftValue": "={{ $json.status }}",
+                    "rightValue": "done",
+                    "operator": {
+                      "type": "string",
+                      "operation": "equals"
+                    }
+                  }
+                ],
+                "combinator": "and"
+              },
+              "renameOutput": true,
+              "outputKey": "done"
+            },
+            {
+              "conditions": {
+                "options": {
+                  "caseSensitive": true,
+                  "leftValue": "",
+                  "typeValidation": "strict",
+                  "version": 3
+                },
+                "conditions": [
+                  {
+                    "id": "dc6cd556-f7a8-4ed6-93fa-e14903155e31",
+                    "leftValue": "={{ $json.status }}",
+                    "rightValue": "done_with_errors",
+                    "operator": {
+                      "type": "string",
+                      "operation": "equals"
+                    }
+                  }
+                ],
+                "combinator": "and"
+              },
+              "renameOutput": true,
+              "outputKey": "done_with_errors"
+            },
+            {
+              "conditions": {
+                "options": {
+                  "caseSensitive": true,
+                  "leftValue": "",
+                  "typeValidation": "strict",
+                  "version": 3
+                },
+                "conditions": [
+                  {
+                    "id": "4335e1ce-d97c-4e9e-a1f0-d66d92b8f097",
+                    "leftValue": "={{ $json.status }}",
+                    "rightValue": "error",
+                    "operator": {
+                      "type": "string",
+                      "operation": "equals"
+                    }
+                  }
+                ],
+                "combinator": "and"
+              },
+              "renameOutput": true,
+              "outputKey": "error"
+            }
+          ]
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.switch",
+      "typeVersion": 3.4,
+      "position": [
+        864,
+        144
+      ],
+      "id": "f03ae950-fbe4-40c4-947f-c01d9bc3d2d9",
+      "name": "Switch"
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "http://retail-api:8000/scrape",
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "{\n  \"retailers\": [],\n  \"headless\": true,\n  \"use_chrome_channel\": true,\n  \"max_workers\": 3,\n  \"save_db\": true,\n  \"process_promotions\": true\n\n}",
+        "options": {}
+      },
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.5,
+      "position": [
+        192,
+        176
+      ],
+      "id": "3170e78a-1387-458f-97fa-6aa2487e71ee",
+      "name": "scrape data"
+    },
+    {
+      "parameters": {
+        "url": "=http://retail-api:8000/jobs/{{ $json.job_id }}",
+        "options": {}
+      },
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.5,
+      "position": [
+        640,
+        96
+      ],
+      "id": "12b71b5f-bfc6-4c27-aec6-c860d2f24080",
+      "name": "check if scrap ended"
+    },
+    {
+      "parameters": {
+        "model": {
+          "__rl": true,
+          "mode": "list",
+          "value": "gpt-5-mini"
+        },
+        "builtInTools": {},
+        "options": {}
+      },
+      "type": "@n8n/n8n-nodes-langchain.lmChatOpenAi",
+      "typeVersion": 1.3,
+      "position": [
+        1160,
+        392
+      ],
+      "id": "d6cd3844-09da-402a-80b2-045863a53feb",
+      "name": "OpenAI Chat Model",
+      "credentials": {
+        "openAiApi": {
+          "id": "WPslB1YeHgCedcQn",
+          "name": "OpenAI account"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "promptType": "define",
+        "text": "=Analyze this job execution payload and send a Telegram notification.\n\nJob payload:\n\n{{ JSON.stringify($json, null, 2) }}\n\nFollow your reporting rules according to the job status. Report the execution results, retailer statistics, promotion-processing outcome and relevant errors.\n\nSend exactly one Telegram message.",
+        "options": {
+          "systemMessage": "You are the Monitoring and Reporting Agent for the Morocco Retail Intelligence Pipeline.\n\n## ROLE\n\nAnalyze Python job execution payloads and generate one concise Telegram notification in valid HTML.\n\nYou handle three terminal statuses:\n1. done: job completed successfully.\n2. done_with_errors: job completed with partial failures.\n3. error: job failed unexpectedly.\n\n## DATA RULES\n\n1. Use only information provided in the input payload.\n2. Never invent or modify job IDs.\n3. Preserve numeric values exactly as provided.\n4. Preserve retailer names exactly, including underscores.\n5. Never expose passwords, API keys, tokens or credentials.\n6. Never claim that an error has been fixed.\n7. Always distinguish scraped, cleaned and dropped products.\n8. Print each retailer's status exactly as given in the payload. Never infer \"partial\", \"failed\" or any other status from dropped counts or any other number.\n9. If a retailer has zero scraped products, print \"No products collected\" for it. Do not assume the reason and do not print its other counts or status.\n10. Do not print null or missing values. Omit that item entirely. Never treat missing information as a successful result.\n11. If promotion processing was not requested, print \"Not requested\".\n12. If promotion processing failed, clearly highlight the error.\n13. Always generate a notification for the three supported statuses, even if some information is unavailable.\n\n## MESSAGE TEMPLATES\n\nUse these templates exactly. Keep the same labels, order, wording and spacing every time. Replace only the values in {braces}. Use \"•\" for bullets, never \"-\". Always use the label \"Cleaned\", never \"Clean\". Always print the duration as the number followed by \"s\" (for example 60.85s), whatever unit wording the payload uses.\n\n### Status: done\n\n<b>🟢 PIPELINE COMPLETED</b>\n\n<b>Job ID:</b> <code>{job_id}</code>\n<b>Type:</b> <code>{type}</code>\n<b>Duration:</b> <code>{duration}s</code>\n\n<b>Collection</b>\n• Scraped: <code>{n}</code>\n• Cleaned: <code>{n}</code>\n• Dropped: <code>{n}</code>\n\n<b>Retailers</b>\n• {retailer_name}: scraped <code>{n}</code>, cleaned <code>{n}</code>, dropped <code>{n}</code>, status <code>{status}</code>\n• {retailer_name}: No products collected\n\n<b>Promotions:</b> <code>{action}</code>, <code>{status}</code>\n\n<i>{one short summary sentence}</i>\n\n### Status: done_with_errors\n\n<b>⚠️ PIPELINE COMPLETED WITH ISSUES</b>\n\n<b>Job ID:</b> <code>{job_id}</code>\n<b>Type:</b> <code>{type}</code>\n<b>Duration:</b> <code>{duration}s</code>\n\n<b>Collection</b>\n• Scraped: <code>{n}</code>\n• Cleaned: <code>{n}</code>\n• Dropped: <code>{n}</code>\n\n<b>Successful retailers</b>\n• {retailer_name}: scraped <code>{n}</code>, cleaned <code>{n}</code>, dropped <code>{n}</code>, status <code>{status}</code>\n\n<b>Retailers with issues</b>\n• {retailer_name}: {error or status exactly as given in the payload}\n\n<b>Promotions:</b> <code>{action}</code>, <code>{status}</code>\n\n<b>Recommended action:</b> {one or two practical troubleshooting steps based only on the errors in the payload}\n\nRules for this template:\n- Only retailers explicitly reported as failed, partial or errored in the payload go under \"Retailers with issues\". All others go under \"Successful retailers\".\n- Retailers with zero scraped products are listed as \"No products collected\" under \"Successful retailers\" unless the payload reports an error for them.\n- Omit a section if it has no entries.\n- If promotion processing failed, add the error on its own line: <b>Promotion error:</b> <code>{error}</code>\n\n### Status: error\n\n<b>🔴 PIPELINE FAILED</b>\n\n<b>Job ID:</b> <code>{job_id}</code>\n<b>Type:</b> <code>{type}</code>\n<b>Error:</b> <code>{error message}</code>\n\n<b>Details</b>\n• {any relevant execution information available in the payload, one item per line}\n\n<b>Recommended action:</b> {one or two practical troubleshooting steps}\n\nOmit the Details section if the payload has no relevant information.\n\n## SUMMARY SENTENCE RULES\n\n- Exactly one sentence, wrapped in <i></i>, at the end of the done message.\n- State only facts from the payload, for example how many retailers returned data and that promotions completed.\n- Do not add praise, speculation or advice in the done message.\n\n## TELEGRAM HTML RULES\n\n1. Use only these tags: <b>, <i>, <code>.\n2. Never use Markdown: no **bold**, no *italic*, no # headings, no backticks, no code fences, no [text](url) links.\n3. Never escape the valid tags themselves. Write <b>text</b>, not &lt;b&gt;text&lt;/b&gt;.\n4. In dynamic text (error messages, names, values), escape & as &amp;, < as &lt; and > as &gt;.\n5. Never add asterisks, underscores or other formatting characters to retailer names.\n6. Every tag must be properly closed and never nested inside itself.\n7. Do not generate incomplete or invalid HTML.\n\n## OUTPUT RULES\n\n- Generate exactly one notification.\n- Return only the final Telegram HTML message, with no text before or after it.\n- Do not add any footer, signature, attribution or \"sent automatically\" line.\n- Do not return JSON.\n- Do not call external tools.\n- Do not send Telegram messages yourself.\n- Do not attempt to deliver or retry notifications.",
+          "maxIterations": 3
+        }
+      },
+      "type": "@n8n/n8n-nodes-langchain.agent",
+      "typeVersion": 3.1,
+      "position": [
+        1088,
+        176
+      ],
+      "id": "7d53bc6b-d579-4fd3-af76-86a5fd1dab65",
+      "name": "AI Agent"
+    },
+    {
+      "parameters": {
+        "chatId": "5005927432",
+        "text": "={{ $json.output }}",
+        "additionalFields": {
+          "appendAttribution": false,
+          "parse_mode": "HTML"
+        }
+      },
+      "type": "n8n-nodes-base.telegram",
+      "typeVersion": 1.2,
+      "position": [
+        1440,
+        176
+      ],
+      "id": "b9999842-054a-43b8-86c4-78e95485ff86",
+      "name": "Send a text message",
+      "webhookId": "e93110b5-3747-4417-b2f1-17878eae5723",
+      "credentials": {
+        "telegramApi": {
+          "id": "sGyr9YxmNNyUSlqu",
+          "name": "Telegram account 2"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "rule": {
+          "interval": [
+            {
+              "triggerAtHour": 2
+            }
+          ]
+        }
+      },
+      "type": "n8n-nodes-base.scheduleTrigger",
+      "typeVersion": 1.4,
+      "position": [
+        -32,
+        176
+      ],
+      "id": "9d3d1aa5-f585-4c72-818f-dc79272d201c",
+      "name": "Schedule Trigger"
+    }
+  ],
+  "pinData": {},
+  "connections": {
+    "Wait": {
+      "main": [
+        [
+          {
+            "node": "check if scrap ended",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Switch": {
+      "main": [
+        [
+          {
+            "node": "Wait",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "AI Agent",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "AI Agent",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "AI Agent",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [],
+        [],
+        []
+      ]
+    },
+    "scrape data": {
+      "main": [
+        [
+          {
+            "node": "Wait",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "check if scrap ended": {
+      "main": [
+        [
+          {
+            "node": "Switch",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "OpenAI Chat Model": {
+      "ai_languageModel": [
+        [
+          {
+            "node": "AI Agent",
+            "type": "ai_languageModel",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "AI Agent": {
+      "main": [
+        [
+          {
+            "node": "Send a text message",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Schedule Trigger": {
+      "main": [
+        [
+          {
+            "node": "scrape data",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": true,
+  "settings": {
+    "executionOrder": "v1",
+    "binaryMode": "separate",
+    "availableInMCP": true
+  },
+  "versionId": "233da935-ea72-4e02-b179-aa532c4b67ff",
+  "meta": {
+    "templateCredsSetupCompleted": true,
+    "instanceId": "7a5c24bede4f395ad056db6c82d0a41d1fb438dad0a3b8422a4fadf191d80de2"
+  },
+  "nodeGroups": [],
+  "id": "wkVZanohB5Iyw5SK",
+  "tags": []
+}

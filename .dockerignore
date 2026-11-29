@@ -1,0 +1,30 @@
+# Git & local secrets
+.git/
+.gitignore
+.env
+.env.*
+
+# Virtual environments & caches
+venv/
+.venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Local data & logs
+data/
+*.csv
+*.log
+logs/
+
+# Tests & editor metadata
+tests/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
