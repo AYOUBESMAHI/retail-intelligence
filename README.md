@@ -1,14 +1,14 @@
 # Retail Intelligence
 
-Retail Intelligence is an automated market-monitoring pipeline for the Moroccan tech e-commerce market. It scrapes product listings daily across 6 major online stores in `MAD`, repairs encoding issues, normalizes brands/models and hardware specifications (`RAM`, `storage`, `CPU`, `GPU`, screen size, etc.), tracks price history and active promotion periods in PostgreSQL, exposes asynchronous job endpoints via FastAPI for n8n scheduling/alerts, and feeds a multi-page Power BI dashboard.
+Retail Intelligence is an automated market-monitoring pipeline for the Moroccan tech e-commerce market. It scrapes product listings daily across 6 major online stores in `MAD`, repairs encoding issues, normalizes brands/models and hardware specifications (`RAM`, `storage`, `CPU`, `GPU`, screen size, etc.), tracks price history and active promotion periods in PostgreSQL, exposes asynchronous job endpoints via FastAPI for n8n scheduling and a Telegram assistant bot, and feeds a multi-page Power BI dashboard.
 
 ## System Architecture
 
 ```text
 +-------------------------------------------------------------------+
 |                   Orchestration & Entrypoints                     |
-|   n8n Schedules / Telegram Alerts  -->  FastAPI (src/api.py)      |
-|   Manual / Local Runs              -->  CLI (src/main.py)         |
+|   n8n Workflows & Telegram Bot    -->  FastAPI (src/api.py)       |
+|   Manual / Local Runs             -->  CLI (src/main.py)          |
 +---------------------------------+---------------------------------+
                                   |
                                   v
@@ -51,7 +51,7 @@ Retail Intelligence is an automated market-monitoring pipeline for the Moroccan 
 | **SQLAlchemy & psycopg2** | Database connection pooling (`connect_timeout`, SSL) and bulk `ON CONFLICT` upserts |
 | **FastAPI, Uvicorn & Pydantic** | Async background-job REST API (`/scrape`, `/promotions/*`, `/jobs/*`) with request validation and single-job locking |
 | **Docker** | Containerizes the FastAPI + Chrome scraper runtime (`mcr.microsoft.com/playwright/python`) for server deployment |
-| **n8n** | Schedules daily scrapes/promotion runs, monitors job completion, and generates Telegram notifications/reports |
+| **n8n & Telegram Bot** | Schedules daily scrapes/promotion runs, monitors jobs with alerts, and powers the interactive **Retail Assistant** Telegram bot for live price & deal comparisons |
 | **Power BI** | Multi-page analytical dashboard for price comparison, discount tracking, and brand/category trends |
 | **pytest** | Offline unit and API test suite using mocked DB connections and static HTML/DataFrame fixtures |
 
@@ -74,7 +74,7 @@ Retail Intelligence is an automated market-monitoring pipeline for the Moroccan 
 - `src/main.py` — CLI runner
 - `src/api.py` — FastAPI server for async jobs
 - `database/retail_intelligence_schema.sql` — PostgreSQL tables and indexes
-- `n8n/` — n8n workflow exports, screenshots, and Docker API instructions
+- `n8n/` — n8n workflow exports, Telegram bot screenshot, and Docker API instructions
 - `dashboard/` — Power BI `.pbix`, PDF export, theme JSON, and screenshots
 - `tests/` — offline pytest suite
 
@@ -118,9 +118,9 @@ Main endpoints (`/docs` for Swagger UI):
 
 For Docker build and deployment steps with the `ai-net` network, see [`n8n/README.md`](n8n/README.md).
 
-## n8n Workflows
+## n8n Workflows & Telegram Bot
 
-Workflow JSON files are in [`n8n/`](n8n/).
+Workflow JSON files and screenshots are in [`n8n/`](n8n/).
 
 **Daily Data Collection & Promotion Processing**
 
@@ -129,6 +129,12 @@ Workflow JSON files are in [`n8n/`](n8n/).
 **Automated Market Intelligence & Reporting**
 
 ![Automated Market Intelligence and Reporting](n8n/Automated%20Market%20Intelligence%20%26%20Reporting.PNG)
+
+**Retail Assistant (Telegram Bot)**
+
+Interactive Telegram bot for querying latest product prices, stock status, discounts, and cross-retailer price comparisons directly from PostgreSQL:
+
+![Retail Assistant Telegram Bot](n8n/Retail%20Assistant.PNG)
 
 ## Power BI Dashboard
 

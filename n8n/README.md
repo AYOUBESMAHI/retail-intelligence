@@ -1,6 +1,6 @@
 # n8n Workflows & Containerized API Deployment
 
-This folder contains the n8n workflow exports used to schedule scraping, process promotions, and generate reports:
+This folder contains the n8n workflow exports used to schedule scraping, process promotions, power the **Retail Assistant** Telegram bot (`Retail Assistant.PNG`), and generate reports:
 
 - `Daily Data Collection & Promotion Processing.json`
 - `Automated Market Intelligence & Reporting.json`
